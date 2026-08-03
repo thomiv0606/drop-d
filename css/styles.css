@@ -311,3 +311,83 @@ h3,
 .redes a:hover {
   color: var(--acento);
 }
+/* ===== RESPONSIVE (Media Queries) ===== */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 1024px) {
+  .hero h1 {
+    font-size: 3.5rem;
+  }
+
+  section {
+    padding: 60px 25px;
+  }
+
+  section h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  /* El header pasa a columna para que no se apriete */
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  .nav ul {
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 50px 20px;
+  }
+
+  section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+
+  /* Las cards ocupan todo el ancho disponible */
+  .card {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  /* Dos imágenes por fila en la galería */
+  .contenedor-galeria img {
+    width: 45%;
+    height: 150px;
+  }
+
+  /* Los botones del formulario se apilan */
+  .botones {
+    flex-direction: column;
+  }
+
+  .botones .btn {
+    width: 100%;
+  }
+
+  /* El botón de WhatsApp un poco más chico */
+  .whatsapp-flotante {
+    width: 50px;
+    height: 50px;
+    font-size: 1.6rem;
+    bottom: 15px;
+    right: 15px;
+  }
+}
