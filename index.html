@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drop D | Casa de Instrumentos Musicales</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome (íconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER con navegación ===== -->
+    <header class="header">
+        <div class="logo">DROP D</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== 1. HERO ===== -->
+        <section class="hero" id="hero">
+            <div class="hero-contenido">
+                <h1>DROP D</h1>
+                <p>Born Heavy.</p>
+                <a href="#galeria" class="btn">Ver catálogo</a>
+            </div>
+        </section>
+
+        <!-- ===== 2. CARDS (categorías y servicios) ===== -->
+        <section class="servicios" id="servicios">
+            <h2>Qué ofrecemos</h2>
+            <div class="contenedor-cards">
+
+                <article class="card">
+                    <img src="assets/img/card-guitarras.jpg" alt="Guitarras eléctricas">
+                    <h3>Guitarras</h3>
+                    <p>Eléctricas, acústicas y criollas. Modelos de 6, 7 y 8 cuerdas listas para afinaciones bajas.</p>
+                    <a href="#contacto" class="btn">Consultar</a>
+                </article>
+
+                <article class="card">
+                    <img src="assets/img/card-bajos.jpg" alt="Bajos eléctricos">
+                    <h3>Bajos</h3>
+                    <p>De 4, 5 y 6 cuerdas, activos y pasivos. Todo lo que necesitás para sostener el fondo.</p>
+                    <a href="#contacto" class="btn">Consultar</a>
+                </article>
+
+                <article class="card">
+                    <img src="assets/img/card-baterias.jpg" alt="Baterías y percusión">
+                    <h3>Baterías y percusión</h3>
+                    <p>Baterías acústicas y electrónicas, platillos, parches y accesorios de percusión.</p>
+                    <a href="#contacto" class="btn">Consultar</a>
+                </article>
+
+                <article class="card">
+                    <img src="assets/img/card-amplificacion.jpg" alt="Amplificadores y pedales">
+                    <h3>Amplificación y efectos</h3>
+                    <p>Cabezales, combos valvulares, pedaleras y procesadores. Probalos en el local antes de comprar.
+                    </p>
+                    <a href="#contacto" class="btn">Consultar</a>
+                </article>
+
+                <article class="card">
+                    <img src="assets/img/card-lutheria.jpg" alt="Taller de luthería">
+                    <h3>Luthería y setup</h3>
+                    <p>Ajuste de mástil, calibración de octavas y cambio de trastes.</p>
+                    <a href="#contacto" class="btn">Consultar</a>
+                </article>
+
+
+
+            </div>
+        </section><!-- ===== 3. GALERÍA (8 imágenes) ===== -->
+        <section class="galeria" id="galeria">
+            <h2>Galería</h2>
+            <div class="contenedor-galeria">
+                <img src="assets/img/galeria-1.jpg" alt="Guitarra eléctrica">
+                <img src="assets/img/galeria-2.jpg" alt="Bajo de cinco cuerdas">
+                <img src="assets/img/galeria-3.jpg" alt="Batería completa">
+                <img src="assets/img/galeria-4.jpg" alt="Amplificador valvular">
+                <img src="assets/img/galeria-5.jpg" alt="Pedalera de efectos">
+                <img src="assets/img/galeria-6.jpg" alt="Platillos">
+                <img src="assets/img/galeria-7.jpg" alt="Micrófono de escenario">
+                <img src="assets/img/galeria-8.jpg" alt="Guitarra acústica">
+            </div>
+        </section>
+
+        <!-- ===== 4. CONTACTO ===== -->
+        <section class="contacto" id="contacto">
+            <h2>Contacto</h2>
+            <form class="formulario">
+
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="tucorreo@mail.com" required>
+
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="11 5555 5555">
+
+                <label for="motivo">Motivo de contacto</label>
+                <select id="motivo" name="motivo">
+                    <option value="compra">Consulta de precio</option>
+                    <option value="reparacion">Reparación / Servicio de Luthier</option>
+                    <option value="otros">Otras consultas</option>
+                </select>
+
+                <p class="titulo-radio">¿Cómo preferís que te contactemos?</p>
+                <div class="opciones">
+                    <input type="radio" id="por-mail" name="preferencia" value="mail" checked>
+                    <label for="por-mail">Por mail</label>
+
+                    <input type="radio" id="por-tel" name="preferencia" value="telefono">
+                    <label for="por-tel">Por teléfono</label>
+                </div>
+
+                <label for="comentarios">Comentarios</label>
+                <textarea id="comentarios" name="comentarios" rows="5" placeholder="Contanos qué necesitás"></textarea>
+
+                <div class="botones">
+                    <button type="submit" class="btn">Enviar</button>
+                    <button type="reset" class="btn btn-secundario">Limpiar</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>Drop D · Casa de instrumentos musicales</p>
+        <p>Talcahuano 79, Buenos Aires · (011) 6242-0277</p>
+        <div class="redes">
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+        <p>&copy; 2026 Drop D. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp (position: fixed) -->
+    <a href="https://wa.me/5491155555555" class="whatsapp-flotante" target="_blank"
+        aria-label="Escribinos por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+
+</html>
